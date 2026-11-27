@@ -9,7 +9,7 @@
   </head>
   <body>
     <header>
-      <h1>こんにちは、世界！</h1>
+      <h1>こんにちは！</h1>
       <nav>
       <ul>
           <li><a href="#about">このサイトについて</a></li>
@@ -25,9 +25,9 @@
       <section id="contact">
         <h2>お問い合わせ</h2>
         <form action="/submit" method="post">
-          <label for="name">名前:</label>
+          <label for="name">名前:近藤綾香</label>
           <input type="text" id="name" name="name" required />
-          <label for="email">メールアドレス:</label>
+          <label for="email">メールアドレス:メアド</label>
           <input type="email" id="email" name="email" required />
           <input type="submit" value="送信" />
         </form>
